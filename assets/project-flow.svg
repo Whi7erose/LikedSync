@@ -1,0 +1,33 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="260" rx="28" fill="#F7F7F7"/>
+  <style>
+    .box { fill: white; stroke: #1DB954; stroke-width: 3; }
+    .text { font-family: Arial, Helvetica, sans-serif; font-size: 20px; font-weight: 700; fill: #191414; text-anchor: middle; }
+    .small { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #555; text-anchor: middle; }
+    .arrow { stroke: #191414; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect x="35" y="78" width="140" height="92" rx="16" class="box"/>
+  <text x="105" y="118" class="text">Start</text>
+  <text x="105" y="145" class="small">Run script</text>
+
+  <path d="M190 124H240" class="arrow"/>
+  <path d="M232 112L246 124L232 136" class="arrow"/>
+
+  <rect x="255" y="78" width="160" height="92" rx="16" class="box"/>
+  <text x="335" y="118" class="text">Spotify Login</text>
+  <text x="335" y="145" class="small">OAuth access</text>
+
+  <path d="M430 124H480" class="arrow"/>
+  <path d="M472 112L486 124L472 136" class="arrow"/>
+
+  <rect x="495" y="78" width="160" height="92" rx="16" class="box"/>
+  <text x="575" y="118" class="text">Liked Songs</text>
+  <text x="575" y="145" class="small">Collect tracks</text>
+
+  <path d="M670 124H720" class="arrow"/>
+  <path d="M712 112L726 124L712 136" class="arrow"/>
+
+  <rect x="735" y="78" width="220" height="92" rx="16" class="box"/>
+  <text x="845" y="118" class="text">Playlist Backup</text>
+  <text x="845" y="145" class="small">Add missing songs</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="300" rx="36" fill="#121212"/>
+  <circle cx="150" cy="150" r="82" fill="#1DB954"/>
+  <path d="M115 118C145 105 185 112 210 127" stroke="#121212" stroke-width="12" stroke-linecap="round"/>
+  <path d="M112 148C142 137 174 142 198 155" stroke="#121212" stroke-width="10" stroke-linecap="round"/>
+  <path d="M114 176C138 169 162 172 182 183" stroke="#121212" stroke-width="8" stroke-linecap="round"/>
+  <path d="M265 91C265 80 274 71 285 71H352C399 71 431 100 431 143C431 185 399 215 352 215H315V229C315 240 306 249 295 249H285C274 249 265 240 265 229V91ZM315 120V166H348C367 166 379 157 379 143C379 129 367 120 348 120H315Z" fill="#FFFFFF"/>
+  <text x="465" y="138" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">LikedSync</text>
+  <text x="468" y="190" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#B3B3B3">Move Spotify liked songs into a playlist</text>
+  <path d="M468 216H740" stroke="#1DB954" stroke-width="8" stroke-linecap="round"/>
+</svg>
